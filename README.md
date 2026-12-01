@@ -1,4 +1,3 @@
-Deployed Link:https://paperpilot-for-researchers.streamlit.app/
 ---
 title: PaperPilot
 emoji: 🤖
@@ -11,7 +10,7 @@ app_file: app.py
 pinned: false
 license: mit
 ---
-
+Deployed Link:https://paperpilot-for-researchers.streamlit.app/
 # PaperPilot — Skeptical AI Research Assistant
 
 **PaperPilot** is an end-to-end Generative AI research assistant that discovers open-access academic papers, ingests full-text PDFs into a vector store, answers questions with page-level clickable citations, verifies every generated sentence against source chunks, and runs a multi-agent LangGraph peer-review pipeline.

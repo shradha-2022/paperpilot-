@@ -1,3 +1,4 @@
+Deployed Link:https://paperpilot-for-researchers.streamlit.app/
 ---
 title: PaperPilot
 emoji: 🤖

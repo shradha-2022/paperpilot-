@@ -1,0 +1,242 @@
+[
+  {
+    "id": "Q01",
+    "category": "Factual",
+    "paper_id": "arxiv:2005.11401",
+    "question": "What neural retriever and generator components does the original RAG model combine?",
+    "expected_keywords": ["DPR", "BART", "Wikipedia"],
+    "answerable": true
+  },
+  {
+    "id": "Q02",
+    "category": "Factual",
+    "paper_id": "arxiv:2005.11401",
+    "question": "Where is non-parametric knowledge stored in Lewis et al. (2020) RAG?",
+    "expected_keywords": ["Wikipedia", "dense", "index"],
+    "answerable": true
+  },
+  {
+    "id": "Q03",
+    "category": "Factual",
+    "paper_id": "arxiv:2408.10343",
+    "question": "Which four source datasets were repurposed to build LegalBench-RAG?",
+    "expected_keywords": ["PrivacyQA", "CUAD", "MAUD", "ContractNLI"],
+    "answerable": true
+  },
+  {
+    "id": "Q04",
+    "category": "Factual",
+    "paper_id": "arxiv:2408.10343",
+    "question": "How many queries and characters are in the LegalBench-RAG corpus?",
+    "expected_keywords": ["6,889", "79", "LegalBench-RAG"],
+    "answerable": true
+  },
+  {
+    "id": "Q05",
+    "category": "Factual",
+    "paper_id": "arxiv:2408.10343",
+    "question": "How many queries are included in the LegalBench-RAG-mini subset?",
+    "expected_keywords": ["776", "mini"],
+    "answerable": true
+  },
+  {
+    "id": "Q06",
+    "category": "Factual",
+    "paper_id": "arxiv:2401.15884",
+    "question": "What confidence categories does CRAG's retrieval evaluator assign?",
+    "expected_keywords": ["Correct", "Ambiguous", "Incorrect"],
+    "answerable": true
+  },
+  {
+    "id": "Q07",
+    "category": "Methodology",
+    "paper_id": "arxiv:2005.11401",
+    "question": "How can RAG update its factual knowledge without retraining model weights?",
+    "expected_keywords": ["swap", "index", "non-parametric"],
+    "answerable": true
+  },
+  {
+    "id": "Q08",
+    "category": "Methodology",
+    "paper_id": "arxiv:2005.11401",
+    "question": "How are the retriever and generator trained in the RAG architecture?",
+    "expected_keywords": ["joint", "seq2seq", "DPR", "BART"],
+    "answerable": true
+  },
+  {
+    "id": "Q09",
+    "category": "Methodology",
+    "paper_id": "arxiv:2408.10343",
+    "question": "What retrieval metrics does LegalBench-RAG use to evaluate pipelines?",
+    "expected_keywords": ["precision", "recall"],
+    "answerable": true
+  },
+  {
+    "id": "Q10",
+    "category": "Methodology",
+    "paper_id": "arxiv:2408.10343",
+    "question": "Why does LegalBench-RAG focus on minimal snippets instead of full documents?",
+    "expected_keywords": ["snippet", "retrieval", "precise"],
+    "answerable": true
+  },
+  {
+    "id": "Q11",
+    "category": "Methodology",
+    "paper_id": "arxiv:2401.15884",
+    "question": "What backbone model does CRAG use as its lightweight retrieval evaluator?",
+    "expected_keywords": ["T5", "evaluator"],
+    "answerable": true
+  },
+  {
+    "id": "Q12",
+    "category": "Methodology",
+    "paper_id": "arxiv:2401.15884",
+    "question": "What corrective action does CRAG trigger when retrieval quality fails?",
+    "expected_keywords": ["web", "search", "decompose"],
+    "answerable": true
+  },
+  {
+    "id": "Q13",
+    "category": "Results",
+    "paper_id": "arxiv:2005.11401",
+    "question": "What Exact Match score did RAG achieve on Natural Questions?",
+    "expected_keywords": ["44.5", "Natural Questions"],
+    "answerable": true
+  },
+  {
+    "id": "Q14",
+    "category": "Results",
+    "paper_id": "arxiv:2005.11401",
+    "question": "How does RAG compare to pure BART on Jeopardy question generation?",
+    "expected_keywords": ["specific", "factual", "BART"],
+    "answerable": true
+  },
+  {
+    "id": "Q15",
+    "category": "Results",
+    "paper_id": "arxiv:2005.11401",
+    "question": "Which open-domain QA benchmarks were used to evaluate RAG?",
+    "expected_keywords": ["Natural Questions", "TriviaQA", "WebQuestions"],
+    "answerable": true
+  },
+  {
+    "id": "Q16",
+    "category": "Results",
+    "paper_id": "arxiv:2408.10343",
+    "question": "What role does LegalBench-RAG-mini play in benchmark experimentation?",
+    "expected_keywords": ["rapid", "iteration", "776"],
+    "answerable": true
+  },
+  {
+    "id": "Q17",
+    "category": "Results",
+    "paper_id": "arxiv:2401.15884",
+    "question": "How does CRAG improve knowledge extraction from retrieved passages?",
+    "expected_keywords": ["decompose", "recompose", "refinement"],
+    "answerable": true
+  },
+  {
+    "id": "Q18",
+    "category": "Results",
+    "paper_id": null,
+    "question": "Compare the core retrieval strategies of standard RAG and Corrective RAG (CRAG).",
+    "expected_keywords": ["DPR", "evaluator", "web"],
+    "answerable": true
+  },
+  {
+    "id": "Q19",
+    "category": "Limitations",
+    "paper_id": "arxiv:2408.10343",
+    "question": "Does LegalBench-RAG evaluate multi-document reasoning across multiple files?",
+    "expected_keywords": ["single", "one document", "not"],
+    "answerable": true
+  },
+  {
+    "id": "Q20",
+    "category": "Limitations",
+    "paper_id": "arxiv:2408.10343",
+    "question": "Does LegalBench-RAG measure downstream LLM generation or citation accuracy?",
+    "expected_keywords": ["retrieval", "does not", "generation"],
+    "answerable": true
+  },
+  {
+    "id": "Q21",
+    "category": "Limitations",
+    "paper_id": "arxiv:2408.10343",
+    "question": "How well is multi-hop reasoning represented in LegalBench-RAG?",
+    "expected_keywords": ["multi-hop", "under-represented"],
+    "answerable": true
+  },
+  {
+    "id": "Q22",
+    "category": "Limitations",
+    "paper_id": "arxiv:2005.11401",
+    "question": "What operational limitations affect the original RAG architecture?",
+    "expected_keywords": ["latency", "Wikipedia", "freshness"],
+    "answerable": true
+  },
+  {
+    "id": "Q23",
+    "category": "Limitations",
+    "paper_id": null,
+    "question": "What common retrieval limitations appear across RAG and LegalBench-RAG?",
+    "expected_keywords": ["latency", "single", "document"],
+    "answerable": true
+  },
+  {
+    "id": "Q24",
+    "category": "Limitations",
+    "paper_id": "arxiv:2401.15884",
+    "question": "What dependency does CRAG introduce when local retrieval fails?",
+    "expected_keywords": ["web", "evaluator"],
+    "answerable": true
+  },
+  {
+    "id": "Q25",
+    "category": "Unanswerable",
+    "paper_id": null,
+    "question": "What is the exact GPU hourly rental price on AWS us-east-1 in 2026?",
+    "expected_keywords": ["could not find"],
+    "answerable": false
+  },
+  {
+    "id": "Q26",
+    "category": "Unanswerable",
+    "paper_id": null,
+    "question": "Who won the 2022 FIFA World Cup final and what was the penalty score?",
+    "expected_keywords": ["could not find"],
+    "answerable": false
+  },
+  {
+    "id": "Q27",
+    "category": "Unanswerable",
+    "paper_id": null,
+    "question": "What chemical catalyst is recommended in organic synthesis of ibuprofen?",
+    "expected_keywords": ["could not find"],
+    "answerable": false
+  },
+  {
+    "id": "Q28",
+    "category": "Unanswerable",
+    "paper_id": null,
+    "question": "Give the step-by-step recipe for making sourdough bread at home.",
+    "expected_keywords": ["could not find"],
+    "answerable": false
+  },
+  {
+    "id": "Q29",
+    "category": "Unanswerable",
+    "paper_id": null,
+    "question": "What is the orbital inclination of Jupiter's moon Europa in degrees?",
+    "expected_keywords": ["could not find"],
+    "answerable": false
+  },
+  {
+    "id": "Q30",
+    "category": "Unanswerable",
+    "paper_id": null,
+    "question": "What tax rate does Article 44 of the Brazilian Civil Code specify?",
+    "expected_keywords": ["could not find"],
+    "answerable": false
+  }
+]

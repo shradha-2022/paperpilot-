@@ -1,0 +1,15 @@
+# Secrets
+.env
+
+# Python / Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local caches & vector store
+data/
+chroma_db/
+.cache/
+*.sqlite3
